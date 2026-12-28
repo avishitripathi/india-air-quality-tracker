@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "india-air-quality-tracker"
+version = "1.0.0"
+description = "End-to-end air quality data engineering and analytics platform for Indian cities using CPCB data via data.gov.in, Supabase PostgreSQL, Streamlit, Plotly, and GitHub Actions."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v"

@@ -1,0 +1,15 @@
+# Core data & HTTP
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+requests>=2.31.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Database (Supabase PostgreSQL)
+psycopg2-binary>=2.9.9,<3.0.0
+
+# Dashboard & Visualization
+streamlit>=1.36.0,<2.0.0
+plotly>=5.22.0,<6.0.0
+
+# Testing
+pytest>=8.2.0,<9.0.0

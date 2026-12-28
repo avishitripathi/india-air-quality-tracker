@@ -1,0 +1,7 @@
+date,city,state,station,pollutant_id,avg_value,min_value,max_value,value_scale
+2025-01-15,Delhi,Delhi,ITO - CPCB,PM2.5,248,180,310,raw_concentration
+2025-01-15,Delhi,Delhi,ITO - CPCB,PM10,390,310,455,raw_concentration
+2025-01-15,Delhi,Delhi,ITO - CPCB,NO2,78,52,110,raw_concentration
+2025-01-15,Delhi,Delhi,ITO - CPCB,SO2,14,10,22,raw_concentration
+2025-01-15,Delhi,Delhi,ITO - CPCB,CO,1.8,1.1,2.6,raw_concentration
+2025-01-15,Delhi,Delhi,ITO - CPCB,O3,38,18,60,raw_concentration
