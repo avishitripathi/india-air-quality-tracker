@@ -36,7 +36,7 @@ The dashboard includes:
 - High-pollution locations
 - Historical and seasonal trends
 
-*Add dashboard screenshots here after deployment.*
+*Add dashboard screenshots here after deployment*
 
 ## Technology Stack
 
