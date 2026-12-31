@@ -134,7 +134,7 @@ Use the saved sample data:
 python -m pipeline.run_pipeline --snapshot data/live_cpcb_snapshot.json --trigger local_demo
 ```
 
-Fetch the latest readings from the API:
+Fetch latest readings from the API:
 
 ```bash
 python -m pipeline.run_pipeline --trigger manual
