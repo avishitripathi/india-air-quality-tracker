@@ -128,7 +128,7 @@ You can leave the database URL empty to use the local SQLite database.
 
 ### 5. Run the data pipeline
 
-Use the saved sample data:
+Use saved sample data:
 
 ```bash
 python -m pipeline.run_pipeline --snapshot data/live_cpcb_snapshot.json --trigger local_demo
